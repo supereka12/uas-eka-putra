@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Family Tree Web App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<main>
+
+<!-- ================= FAMILY TREE ================= -->
+<section id="visual" class="active">
+  <h2>Struktur Silsilah Keluarga</h2>
+  <div>
+        <input type="text" id="siblingName" placeholder="Nama Saudara">
+    <button onclick="addSibling()">Tambah Saudara</button>
+  </div>
+
+  <div class="tree">
+        <!-- AKU -->
+    <h3>Saya</h3>
+    <div class="row">
+      <div class="node root">AKU</div>
+    </div>
+
+    <!-- KAKEK & NENEK (PALING ATAS) -->
+    <h3>Kakek & Nenek</h3>
+    <div class="row">
+      <div class="node parent">Kakek</div>
+      <div class="node parent">Nenek</div>
+    </div>
+
+    <!-- ORANG TUA -->
+    <h3>Orang Tua</h3>
+    <div class="row">
+      <div class="node parent">Ayah</div>
+      <div class="node parent">Ibu</div>
+    </div>
+
+
+
+    <!-- SAUDARA (PALING BAWAH) -->
+    <h3>Saudara</h3>
+    <div class="row" id="siblings"></div>
+
+  </div>
+</section>
+
+
+</main>
+
+<footer>
+  UAS Matematika Informatika © 2025
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
